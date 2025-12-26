@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>N & T | The Tale of Us</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>❤️</text></svg>">
+</head>
+
+<body>
+
+    <audio id="bg-music" loop>
+        <source src="assets/music.mp3" type="audio/mpeg">
+    </audio>
+
+    <nav class="navbar">
+        <div class="nav-content">
+            <div class="logo">N & T</div>
+            <div class="nav-links">
+                <span class="nav-link-item active" onclick="navigateTo('home')">หน้าแรก</span>
+                <span class="nav-link-item" onclick="navigateTo('story')">นิทาน</span>
+                <span class="nav-link-item" onclick="navigateTo('feelings')">ความรู้สึก</span>
+                <span class="nav-link-item" onclick="navigateTo('game')">อนาคต</span>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="page-section active">
+        <div class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">NATHEE & TECHO</h1>
+                <p>ตั้งแต่วันที่เตโชเดินเข้ามา... โลกของนทีก็เปลี่ยนไป</p>
+                <div class="timer-box">
+                    <p>เรารักกันมาแล้ว</p>
+                    <div id="counter" class="timer-text">Loading...</div>
+                </div>
+                <button class="btn-primary" onclick="startJourney()">เปิดอ่านนิทานของเรา ❤️</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="story" class="page-section">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 2rem;">
+                <h1 style="font-size: 2.5rem;">The Tale of Us</h1>
+                <p style="color: #888;">กาลครั้งหนึ่งนานมาแล้ว...</p>
+            </div>
+
+            <div class="story-quote-box">
+                <p class="quote-text">
+                    "นิทานเรื่องนี้... ไม่มีเจ้าชายขี่ม้าขาว<br>
+                    มีแต่ 'ผู้ชายธรรมดา' ที่รัก 'เตโช' หมดหัวใจ<br>
+                    และจะรักตลอดไป..."
+                </p>
+            </div>
+
+            <div class="story-card">
+                <div class="chapter-title">Chapter 1</div>
+                <h3>การพบกันของโชคชะตา 🎓</h3>
+                <span class="story-date">18 มีนาคม 2568</span>
+                <img src="assets/images/story-1.jpg" alt="First Meet" class="story-img">
+                <p style="text-align: left;">วันสอบสัมภาษณ์... สายตาของนทีได้ไปสะดุดกับคนคนนึง
+                    วินาทีนั้นเหมือนโลกหยุดหมุน...</p>
+            </div>
+            <div class="timeline-connector"></div>
+
+            <div class="story-card">
+                <div class="chapter-title">Chapter 2</div>
+                <h3>ข้อความแรกที่ส่งถึงกัน 💬</h3>
+                <span class="story-date">The Beginning</span>
+                <img src="assets/images/story-2.jpg" alt="Chatting" class="story-img">
+                <p style="text-align: left;">จากคนแปลกหน้า กลายเป็นคนคุ้นเคย... เสียงไลน์จากเตโชคือเสียงที่รอคอยที่สุด
+                </p>
+            </div>
+            <div class="timeline-connector"></div>
+
+            <div class="story-card">
+                <div class="chapter-title">Chapter 3</div>
+                <h3>พื้นที่ปลอดภัย 🏠</h3>
+                <span class="story-date">Comfort Zone</span>
+                <img src="assets/images/story-3.jpg" alt="Comfort Zone" class="story-img">
+                <p style="text-align: left;">โลกภายนอกอาจจะใจร้าย แต่เตโชคือที่พักใจของนทีเสมอ...</p>
+            </div>
+            <div class="timeline-connector"></div>
+
+            <div class="story-card">
+                <div class="chapter-title">Chapter 4</div>
+                <h3>คำสัญญาของสองเรา ❤️</h3>
+                <span class="story-date">05 พฤศจิกายน 2568</span>
+                <img src="assets/images/photo1.jpg" alt="Anniversary" class="story-img">
+                <p style="text-align: left;">และแล้วเราก็ตกลงเป็นแฟนกัน... ขอบคุณที่เลือกนทีนะครับ</p>
+            </div>
+            <div class="timeline-connector"></div>
+
+            <div class="story-card">
+                <div class="chapter-title">To Be Continued...</div>
+                <h3>จับมือเดินต่อไปนะ ♾️</h3>
+                <img src="assets/images/story-4.jpg" alt="Forever" class="story-img">
+                <p style="text-align: left;">นิทานเรื่องนี้ยังไม่จบ... เพราะเราจะเขียนบทต่อไปด้วยกัน</p>
+            </div>
+
+            <div style="width: 100%; margin-top: 4rem;">
+                <h2 style="text-align: center; color: var(--pink-main); margin-bottom: 20px;">Open When...</h2>
+                <div class="open-when-item"
+                    onclick="openModal('💌 เปิดเมื่อคิดถึง', 'ถ้าความคิดถึงมันส่งเสียงได้...\nเตโชคงหูอื้อไปหมดแล้วนะตอนนี้\n\nคิดถึงนะครับ ❤️')">
+                    <h3>💌 เปิดเมื่อคิดถึง</h3><span>👉</span>
+                </div>
+                <div class="open-when-item"
+                    onclick="openModal('🔋 เปิดเมื่อเหนื่อย', 'คนเก่งของนที... พักผ่อนนะครับ\nนทีภูมิใจในตัวเตโชที่สุดเลย 🫂')">
+                    <h3>🔋 เปิดเมื่อเหนื่อย</h3><span>👉</span>
+                </div>
+                <div class="open-when-item"
+                    onclick="openModal('🏳️ เปิดเมื่อโกรธกัน', 'นทียอมแพ้แล้วครับ... ดีกันนะ 🥺🍕')">
+                    <h3>🏳️ เปิดเมื่อโกรธกัน</h3><span>👉</span>
+                </div>
+                <div class="open-when-item"
+                    onclick="openModal('📅 เปิดเมื่อวันครบรอบ', 'สุขสันต์วันครบรอบนะครับ! รักนะครับคุณแฟน 👵👴')">
+                    <h3>📅 เปิดเมื่อวันครบรอบ</h3><span>👉</span>
+                </div>
+            </div>
+
+            <button class="next-page-btn" onclick="navigateTo('feelings')">ไปบทถัดไป (ความรู้สึก) 👉</button>
+        </div>
+    </section>
+
+    <section id="feelings" class="page-section">
+        <div class="container">
+            <h1>วันนี้เตโชรู้สึกยังไง?</h1>
+            <p>กดบอกนทีได้เลยนะ พร้อมรับฟังเสมอ</p>
+
+            <div class="mood-grid">
+                <div class="mood-btn" data-msg="นทีขอโทษจริงๆ นะครับ 🥺\nดีกันนะคนเก่ง ❤️"><span
+                        class="mood-icon">😠</span> โกรธ</div>
+                <div class="mood-btn" data-msg="พักผ่อนนะครับ\nนทีนวดไหล่ให้นะ ✌️"><span class="mood-icon">😔</span>
+                    เหนื่อย</div>
+                <div class="mood-btn" data-msg="คิดถึงมากๆ\nคืนนี้วิดีโอคอลกันนะ ❤️"><span class="mood-icon">💗</span>
+                    คิดถึง</div>
+                <div class="mood-btn" data-msg="เชื่อใจนทีนะ นทีรักเตโชที่สุด 🤍"><span class="mood-icon">🤍</span>
+                    ไม่มั่นใจ</div>
+                <div class="mood-btn" data-msg="กินยา แล้วนอนพักผ่อนเยอะๆ นะ 😷💊"><span class="mood-icon">😷</span>
+                    ไม่สบาย</div>
+                <div class="mood-btn" data-msg="นทีมีแค่เตโชคนเดียวครับ 🔐"><span class="mood-icon">😤</span> หึง/น้อยใจ
+                </div>
+                <div class="mood-btn" data-msg="ยิ้มเยอะๆ นะครับคนเก่ง 😊✨"><span class="mood-icon">🥰</span> มีความสุข
+                </div>
+                <div class="mood-btn" data-msg="มากอดกัน! 🤗"><span class="mood-icon">🤗</span> ขอกอด</div>
+            </div>
+
+            <button class="next-page-btn" onclick="navigateTo('game')">มาเล่นเกมกันเถอะ 🎮</button>
+        </div>
+    </section>
+
+    <section id="game" class="page-section">
+        <div class="container" style="justify-content: center; height: 80vh;">
+            <h1>🔒 ป้อนรหัสลับ</h1>
+            <p>รหัสคือ "วันครบรอบของเรา" (ตัวเลข 6 หลัก)</p>
+            <div class="game-box">
+                <span style="font-size: 3rem;">🔐</span><br>
+                <input type="password" id="pass-input" class="password-input" placeholder="ddmmyy" maxlength="6">
+                <button class="btn-primary" onclick="checkPassword()">ปลดล็อค 🔓</button>
+                <p id="error-msg" style="color: red; margin-top: 10px; opacity: 0; font-family: var(--font-body);">
+                    รหัสผิดครับ! 😠</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="mini-game" class="page-section">
+        <div class="container" style="justify-content: center; min-height: 80vh;">
+            <div style="text-align: center; margin-bottom: 2rem;">
+                <h1 style="color: var(--pink-main); font-size: 2.5rem;">Mission 1</h1>
+                <h2>ภารกิจ: รักนทีแค่ไหน? ❤️</h2>
+                <p>เลือกคำตอบที่ถูกต้องเพื่อไปต่อนะ!</p>
+            </div>
+            <div class="mood-grid" style="max-width: 500px;">
+                <div class="mood-btn" onclick="checkLoveLevel(10)"><span class="mood-icon">🤏</span> 10%</div>
+                <div class="mood-btn" onclick="checkLoveLevel(50)"><span class="mood-icon">😐</span> 50%</div>
+                <div class="mood-btn" onclick="checkLoveLevel(100)" style="border-color: var(--pink-main);"><span
+                        class="mood-icon">💖</span> 100%</div>
+                <div class="mood-btn" onclick="checkLoveLevel(3000)" style="border-color: var(--pink-main);"><span
+                        class="mood-icon">🚀</span> 3000%</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="clicker-game" class="page-section">
+        <div class="container" style="justify-content: center; min-height: 80vh;">
+            <div style="text-align: center; margin-bottom: 1rem;">
+                <h1 style="color: var(--pink-main);">Mission 2</h1>
+                <h2>ภารกิจ: เติมใจให้นที ❤️</h2>
+                <p>กดที่หัวใจย้ำๆ จนกว่านทีจะยิ้มนะ!</p>
+            </div>
+            <div class="progress-track">
+                <div class="progress-fill" id="heart-bar"></div>
+                <div class="marker-point" style="left: 20%;"><img src="assets/images/nathee-sad.jpg" id="img-20"
+                        class="marker-img hidden"><span class="marker-label">20%</span></div>
+                <div class="marker-point" style="left: 50%;"><img src="assets/images/nathee-ok.jpg" id="img-50"
+                        class="marker-img hidden"><span class="marker-label">50%</span></div>
+                <div class="marker-point" style="left: 95%;"><img src="assets/images/nathee-happy.jpg" id="img-100"
+                        class="marker-img hidden"><span class="marker-label">100%</span></div>
+            </div>
+            <button class="big-heart-btn" onclick="clickHeartAction()">
+                <div class="heart-pulse">❤️</div><span
+                    style="font-size: 1.5rem; font-weight: bold; color: white;">รักนที</span>
+            </button>
+            <p id="click-count" style="margin-top: 20px; font-size: 1.2rem; color: var(--pink-main);">0%</p>
+        </div>
+    </section>
+
+    <section id="maze-game" class="page-section">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 1rem;">
+                <h1 style="color: var(--pink-main);">Mission 3</h1>
+                <h2>ภารกิจ: พานทีไปหาเตโช 🏃‍♂️💨</h2>
+                <p>กดปุ่มลูกศร พานทีเดินไปหาเตโชให้หน่อย!</p>
+            </div>
+            <div class="maze-container">
+                <div id="maze-grid" class="maze-grid"></div>
+            </div>
+            <div class="controls">
+                <div></div><button class="control-btn" onclick="movePlayer(0, -1)">⬆️</button>
+                <div></div>
+                <button class="control-btn" onclick="movePlayer(-1, 0)">⬅️</button>
+                <button class="control-btn" onclick="movePlayer(0, 1)">⬇️</button>
+                <button class="control-btn" onclick="movePlayer(1, 0)">➡️</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="future" class="page-section">
+        <div class="space-theme">
+            <div class="space-content">
+                <h1>Coming Soon</h1>
+                <p>เรื่องราวของเรายังอีกยาวไกล... เดินไปด้วยกันนะ 🚀</p>
+                <br><button class="btn-primary" onclick="navigateTo('home')">กลับหน้าแรก</button>
+            </div>
+            <canvas id="space-canvas"></canvas>
+        </div>
+    </section>
+
+    <div class="modal-overlay" id="modal">
+        <div class="modal-box">
+            <h3 id="modal-title" class="modal-title">...</h3>
+            <p id="modal-content" class="modal-content">...</p>
+            <button class="btn-primary" id="close-modal">รับทราบครับ ❤️</button>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

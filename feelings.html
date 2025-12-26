@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feelings</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="nav-content">
+            <div class="logo">N & T</div>
+            <div class="nav-links">
+                <a href="index.html">หน้าแรก</a>
+                <a href="story.html">เรื่องราว</a>
+                <a href="feelings.html" class="active">ความรู้สึก</a>
+                <a href="future.html">อนาคต</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <h1>วันนี้เตโชรู้สึกยังไง?</h1>
+        <p>กดบอกนทีได้เลยนะ พร้อมรับฟังเสมอ</p>
+
+        <div class="mood-grid">
+            <div class="mood-btn" data-msg="นทีขอโทษจริงๆ นะครับ 🥺
+ดีกันนะคนเก่ง สัญญาว่าจะไม่ทำแบบนี้อีก
+รักเตโชนะครับ หายโกรธนะ...">
+                <span class="mood-icon">😠</span> โกรธ
+            </div>
+
+            <div class="mood-btn" data-msg="วันนี้เหนื่อยมากไหมครับ?
+เก่งมากแล้วนะคนดี พักผ่อนนะครับ
+นทีนวดไหล่ให้นะ ฮึบๆ ✌️
+พรุ่งนี้ก็วันใหม่แล้วครับ">
+                <span class="mood-icon">😔</span> เหนื่อย
+            </div>
+
+            <div class="mood-btn" data-msg="นทีก็คิดถึงเตโชเหมือนกัน!
+อยากเจอหน้าใจจะขาดแล้ว
+อดทนอีกนิดนะ...
+เดี๋ยวก็ได้เจอกันแล้ว กอดๆ ❤️">
+                <span class="mood-icon">💗</span> คิดถึง
+            </div>
+
+            <div class="mood-btn" data-msg="ไม่ต้องกลัวนะ...
+ไม่ว่าเจออะไร นทีจะอยู่ข้างๆ เสมอ
+จับมือนทีไว้ นทีไม่ปล่อยมือเตโชแน่นอน
+เชื่อใจนทีนะ 🤍">
+                <span class="mood-icon">🤍</span> ไม่มั่นใจ
+            </div>
+
+            <div class="mood-btn" data-msg="โอ๋ๆ ไม่สบายเหรอครับ?
+กินยา แล้วนอนพักผ่อนเยอะๆ นะ
+ห่มผ้าหนาๆ ด้วย...
+หายไวๆ นะครับ นทีเป็นห่วงมากนะ 😷">
+                <span class="mood-icon">😷</span> ไม่สบาย
+            </div>
+
+            <div class="mood-btn" data-msg="หึงเหรอครับ? น่ารักจัง...
+แต่ไม่ต้องห่วงนะ นทีมีแค่เตโชคนเดียว
+ทั้งตัวและหัวใจ เป็นของเตโชหมดแล้ว
+รักคนเดียวจริงๆ ครับ 🔐">
+                <span class="mood-icon">😤</span> หึง/น้อยใจ
+            </div>
+
+            <div class="mood-btn" data-msg="ดีใจจังที่เห็นเตโชยิ้ม!
+รอยยิ้มของเตโชคือความสุขของนทีนะ
+โลกสดใสขึ้นเยอะเลย
+ยิ้มเยอะๆ นะครับ 😊">
+                <span class="mood-icon">🥰</span> มีความสุข
+            </div>
+
+            <div class="mood-btn" data-msg="มานี่มา... กอดแน่นๆ เลย!
+🤗🤗🤗
+รู้สึกดีขึ้นไหมครับ?
+อ้อมกอดนทีมีไว้ให้เตโชเสมอนะ">
+                <span class="mood-icon">🤗</span> ขอกอด
+            </div>
+        </div>
+
+        <a href="future.html" class="next-page-btn">
+            ไปดูอนาคตของเรา 🚀
+        </a>
+    </div>
+
+    <div class="modal-overlay" id="modal">
+        <div class="modal-box">
+            <h3 id="modal-title" class="modal-title">จากใจนที ❤️</h3>
+            <p id="modal-text" class="modal-content">...</p>
+            <button class="btn-primary" id="close-modal">รับทราบครับ ❤️</button>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

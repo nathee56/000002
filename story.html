@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Story</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="nav-content">
+            <div class="logo">N & T</div>
+            <div class="nav-links">
+                <a href="index.html">หน้าแรก</a>
+                <a href="story.html" class="active">เรื่องราว</a>
+                <a href="feelings.html">ความรู้สึก</a>
+                <a href="future.html">อนาคต</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div style="text-align: center; margin-bottom: 2rem;">
+            <h1>Our Journey</h1>
+            <p>บันทึกการเดินทางของหัวใจ</p>
+        </div>
+
+        <div class="story-card">
+            <span class="story-date">18 มีนาคม 2568</span>
+            <h3>เจอกันครั้งแรก</h3>
+            <img src="assets/images/story-1.jpg" alt="First Meet" class="story-img">
+            <p>วันสอบสัมภาษณ์... วินาทีแรกที่นทีได้เห็นหน้าเตโช<br>โลกก็เหมือนหยุดหมุนไปเลย</p>
+        </div>
+
+        <div class="timeline-connector"></div>
+
+        <div class="story-card">
+            <span class="story-date">05 พฤศจิกายน 2568</span>
+            <h3>วันที่เราเป็นแฟนกัน ❤️</h3>
+            <p>ขอบคุณที่ตอบรับความรู้สึกของนทีนะ<br>นทีสัญญาว่าจะดูแลเตโชให้ดีที่สุด</p>
+        </div>
+
+        <div style="width: 100%; margin-top: 3rem;">
+            <h2 style="text-align: center; color: var(--pink-main); margin-bottom: 20px;">Open When...</h2>
+            <p style="text-align: center; margin-bottom: 20px; font-size: 0.9rem;">กดที่ปุ่มเพื่ออ่านความในใจของนทีนะ
+            </p>
+
+            <div class="open-when-item"
+                onclick="openModal('💌 เปิดเมื่อคิดถึง', 'ถ้าความคิดถึงมันส่งเสียงได้... \nเตโชคงหูอื้อไปหมดแล้วนะตอนนี้\n\nนทีก็คิดถึงเตโชเหมือนกันครับ\nถ้าเหงา โทรมานะ นทีรอรับสายเสมอ ❤️')">
+                <h3>💌 เปิดเมื่อคิดถึง</h3>
+                <span style="font-size: 1.2rem;">👉</span>
+            </div>
+
+            <div class="open-when-item"
+                onclick="openModal('🔋 เปิดเมื่อเหนื่อย', 'คนเก่งของนที... \nวันนี้เหนื่อยมากไหมครับ?\n\nหลับตานะ จินตนาการว่านทีกอดเตโชแน่นๆ\nพักผ่อนนะ พรุ่งนี้ก็เช้าแล้ว\nนทีภูมิใจในตัวเตโชเสมอนะ 🫂')">
+                <h3>🔋 เปิดเมื่อเหนื่อย</h3>
+                <span style="font-size: 1.2rem;">👉</span>
+            </div>
+
+            <div class="open-when-item"
+                onclick="openModal('🏳️ เปิดเมื่อโกรธกัน', 'นทียอมแพ้แล้วครับ... ยกธงขาวแล้ว 🏳️\n\nนทีขอโทษนะครับที่ทำตัวไม่น่ารัก\nดีกันนะ รักเตโชคนเดียวจริงๆ\nหายงอนนะครับ... เดี๋ยวพาไปกินขนมนะ 🥺')">
+                <h3>🏳️ เปิดเมื่อโกรธกัน</h3>
+                <span style="font-size: 1.2rem;">👉</span>
+            </div>
+
+            <div class="open-when-item"
+                onclick="openModal('😢 เปิดเมื่อร้องไห้', 'อย่าร้องไห้คนเดียวเลยนะ...\nถ้าน้ำตามันไหล ให้ไหล่ของนทีซับให้นะครับ\n\nไม่เป็นไรนะ... ร้องออกมาให้พอ\nแล้วนทีจะกอดเตโชไว้เอง จนกว่าจะยิ้มได้นะ ❤️')">
+                <h3>😢 เปิดเมื่อร้องไห้</h3>
+                <span style="font-size: 1.2rem;">👉</span>
+            </div>
+
+            <div class="open-when-item"
+                onclick="openModal('📅 เปิดเมื่อวันครบรอบ', 'สุขสันต์วันครบรอบนะครับ! 🎉\n\nขอบคุณที่เข้ามาเป็นความสุขให้นที\nขอบคุณที่อดทนและจับมือกันมาถึงวันนี้\nรักเตโชนะครับ... อยู่ด้วยกันไปนานๆ นะ 👵👴')">
+                <h3>📅 เปิดเมื่อวันครบรอบ</h3>
+                <span style="font-size: 1.2rem;">👉</span>
+            </div>
+        </div>
+
+        <a href="feelings.html" class="next-page-btn">
+            ไปบอกความรู้สึกกันต่อ 👉
+        </a>
+    </div>
+
+    <div class="modal-overlay" id="modal">
+        <div class="modal-box">
+            <h3 id="modal-title" class="modal-title">...</h3>
+            <p id="modal-content" class="modal-content">...</p>
+            <button class="btn-primary" id="close-modal">รับทราบครับ ❤️</button>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
